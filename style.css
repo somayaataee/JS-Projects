@@ -1,0 +1,40 @@
+/* ==============1========= */
+/* body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+nav a .hex{
+background-color: aquamarine;
+}
+nav a .simple{
+background-color: aquamarine;
+}
+.root{
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+.head{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+    
+}
+.button{
+    border: 2px;
+    border-radius: 20%;
+    cursor: pointer;
+} */
+ /* ==================2============ */
+ body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+ }
