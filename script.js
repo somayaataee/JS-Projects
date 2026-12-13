@@ -28,22 +28,69 @@
 //=============================================================
 
 //------2----------------counter App
+// let count =0;
+// let value = document.getElementById('value');
 
-let count =0;
-let value = document.getElementById('value');
+// function decrease(){
+//     // count =count -1;
+//     count--;
+//     setColor();
+// }
+// function increase(){
+//     count++;
+//     setColor();
+// }
+// function reset(){
+//     count=0;
+//     setColor();
+// }
 
-function decrease(){
-    // count =count -1;
-    count--;
-    value.textContent =count;
-}
-function increase(){
-    count++;
-    value.textContent=count;
+// function setColor(){
+// if(count > 0){
+//     value.style.color = 'green';
+// }else if(count < 0){
+//     value.style.color = 'red';
+// }else{
+//     value.style.color ='gray';
+// }
+//     value.textContent=count;
+// }
 
+//=============================================================
+
+//------3----------------review App
+
+const reviews =[
+    {id:1,name:'shrek',gender:1,job:'Boss',img:'./images/Shrek_Dreamworks_Animation_Wiki_Fandom.jpg',text:'you are the best'},
+    {id:2,name:'Snow White',gender:0,job:'Web Developer',img:'./images/Snow_White_Disney_Princess.jpg',text:'you are beuty and nice'},
+    {id:1,name:'Tom',gender:1,job:'Designer',img:'./images/Tom_Cat_Character_Profile_Wikia_Fandom_characterprofile.jpg',text:'you are  verrry noisy'},
+]
+
+const img = document.getElementById('person-image');
+const autor= document.getElementById('autor');
+const job = document.getElementById('job');
+const text = document.getElementById('info');
+const prevBtn = document.querySelector('.prev-btn');
+const nextBtn = document.querySelector('.next-btn');
+
+
+let currenItem = Math.floor(Math.random()*reviews.length);
+
+let item =reviews[currenItem];
+img.src = item.img;
+autor.textContent =item.name;
+job.textContent =item.job;
+text.textContent=item.text;
+
+nextBtn.addEventListener('click',function(){
+currenItem ++;
+
+if(currenItem >= reviews.length){
+    currenItem =0;
 }
-function reset(){
-    count=0;
-    value.textContent=count;
-    
-}
+let item =reviews[currenItem];
+img.src = item.img;
+autor.textContent =item.name;
+job.textContent =item.job;
+text.textContent=item.text;
+});
