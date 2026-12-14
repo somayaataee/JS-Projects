@@ -76,11 +76,14 @@ const nextBtn = document.querySelector('.next-btn');
 
 let currenItem = Math.floor(Math.random()*reviews.length);
 
-let item =reviews[currenItem];
-img.src = item.img;
-autor.textContent =item.name;
-job.textContent =item.job;
-text.textContent=item.text;
+function showItem(index){
+    let item =reviews[index];
+    img.src = item.img;
+    autor.textContent =item.name;
+    job.textContent =item.job;
+    text.textContent=item.text;
+}
+
 
 nextBtn.addEventListener('click',function(){
 currenItem ++;
@@ -88,9 +91,13 @@ currenItem ++;
 if(currenItem >= reviews.length){
     currenItem =0;
 }
-let item =reviews[currenItem];
-img.src = item.img;
-autor.textContent =item.name;
-job.textContent =item.job;
-text.textContent=item.text;
+    showItem(currenItem);
 });
+
+prevBtn.addEventListener('click',function(){
+    currenItem --;
+    if(currenItem < 0){
+        currenItem =reviews.length -1 ;
+    }
+    showItem(currenItem);
+})
