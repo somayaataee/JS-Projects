@@ -60,44 +60,57 @@
 
 //------3----------------review App
 
-const reviews =[
-    {id:1,name:'shrek',gender:1,job:'Boss',img:'./images/Shrek_Dreamworks_Animation_Wiki_Fandom.jpg',text:'you are the best'},
-    {id:2,name:'Snow White',gender:0,job:'Web Developer',img:'./images/Snow_White_Disney_Princess.jpg',text:'you are beuty and nice'},
-    {id:1,name:'Tom',gender:1,job:'Designer',img:'./images/Tom_Cat_Character_Profile_Wikia_Fandom_characterprofile.jpg',text:'you are  verrry noisy'},
-]
+// const reviews =[
+//     {id:1,name:'shrek',gender:1,job:'Boss',img:'./images/Shrek_Dreamworks_Animation_Wiki_Fandom.jpg',text:'you are the best'},
+//     {id:2,name:'Snow White',gender:0,job:'Web Developer',img:'./images/Snow_White_Disney_Princess.jpg',text:'you are beuty and nice'},
+//     {id:1,name:'Tom',gender:1,job:'Designer',img:'./images/Tom_Cat_Character_Profile_Wikia_Fandom_characterprofile.jpg',text:'you are  verrry noisy'},
+// ]
 
-const img = document.getElementById('person-image');
-const autor= document.getElementById('autor');
-const job = document.getElementById('job');
-const text = document.getElementById('info');
-const prevBtn = document.querySelector('.prev-btn');
-const nextBtn = document.querySelector('.next-btn');
-
-
-let currenItem = Math.floor(Math.random()*reviews.length);
-
-function showItem(index){
-    let item =reviews[index];
-    img.src = item.img;
-    autor.textContent =item.name;
-    job.textContent =item.job;
-    text.textContent=item.text;
-}
+// const img = document.getElementById('person-image');
+// const autor= document.getElementById('autor');
+// const job = document.getElementById('job');
+// const text = document.getElementById('info');
+// const prevBtn = document.querySelector('.prev-btn');
+// const nextBtn = document.querySelector('.next-btn');
 
 
-nextBtn.addEventListener('click',function(){
-currenItem ++;
+// let currenItem = Math.floor(Math.random()*reviews.length);
 
-if(currenItem >= reviews.length){
-    currenItem =0;
-}
-    showItem(currenItem);
-});
+// function showItem(index){
+//     let item =reviews[index];
+//     img.src = item.img;
+//     autor.textContent =item.name;
+//     job.textContent =item.job;
+//     text.textContent=item.text;
+// }
 
-prevBtn.addEventListener('click',function(){
-    currenItem --;
-    if(currenItem < 0){
-        currenItem =reviews.length -1 ;
-    }
-    showItem(currenItem);
+
+// nextBtn.addEventListener('click',function(){
+// currenItem ++;
+
+// if(currenItem >= reviews.length){
+//     currenItem =0;
+// }
+//     showItem(currenItem);
+// });
+
+// prevBtn.addEventListener('click',function(){
+//     currenItem --;
+//     if(currenItem < 0){
+//         currenItem =reviews.length -1 ;
+//     }
+//     showItem(currenItem);
+// })
+// --4============= Chrom Extension ===========================
+
+const inputEl = document.getElementById('input-el');
+const saveBtn =document.getElementById('save-btn');
+const tabBtn = document.getElementById('tab-btn');
+const deleteBtn = document.getElementById('delete-btn');
+
+let list = [];
+
+saveBtn.addEventListener('click',function(){
+    console.log(inputEl.value);
+    
 })
