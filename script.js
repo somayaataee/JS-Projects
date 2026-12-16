@@ -101,16 +101,31 @@
 //     }
 //     showItem(currenItem);
 // })
-// --4============= Chrom Extension ===========================
 
+// --4============= Chrom Extension ===========================
 const inputEl = document.getElementById('input-el');
 const saveBtn =document.getElementById('save-btn');
 const tabBtn = document.getElementById('tab-btn');
 const deleteBtn = document.getElementById('delete-btn');
+const listEl = document.getElementById('list-el');
 
 let list = [];
 
 saveBtn.addEventListener('click',function(){
-    console.log(inputEl.value);
+   list.push(inputEl.value);
+   renderList();
+   inputEl.value ='';
     
-})
+});
+
+function renderList(){
+    let listItem ='';
+    for(let i =0 ;i < list.length ; i++){
+        listItem +=`
+        <li>
+            <a target = '_blank' href='${list[i]}'>${list[i]}</a>
+        </li>
+        `
+    }
+    listEl.innerHTML =listItem;
+}
