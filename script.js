@@ -110,9 +110,20 @@ const deleteBtn = document.getElementById('delete-btn');
 const listEl = document.getElementById('list-el');
 
 let list = [];
+const localStorageList = JSON.parse(localStorage.getItem('myList'));
+if(localStorageList){
+    list = localStorageList;
+    renderList();
+}
 
+deleteBtn.addEventListener('dblclick',function(){
+    localStorage.clear();
+    list=[];
+    renderList();
+})
 saveBtn.addEventListener('click',function(){
    list.push(inputEl.value);
+   localStorage.setItem("myList",JSON.stringify(list));
    renderList();
    inputEl.value ='';
     
