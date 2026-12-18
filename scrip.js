@@ -101,3 +101,21 @@
 //     }
 //     showItem(currenItem);
 // })
+// ========================= 5 password validation
+const passwordEl = document.getElementById('password');
+const seeEl = document.getElementById('see');
+
+is_validation =false;
+
+seeEl.addEventListener('click',function(){
+    if(is_validation){
+        passwordEl.type = 'password';
+        is_validation=false;
+        seeEl.textContent ='🫣'
+
+    }else{
+        passwordEl.type = 'text';
+        is_validation = true;
+        seeEl.textContent ='🙂';
+    }
+})

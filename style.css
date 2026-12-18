@@ -6,7 +6,7 @@
     justify-content: center;
     text-align: center;
     align-items: center;
-    min-width: 400px;
+    /* min-width: 400px; */
 }
 /*
 nav a .hex{
@@ -61,3 +61,35 @@ background-color: aquamarine;
     color:rgb(247, 101, 242) ;
     
   } */
+   /* =================================== 5 ===================== */
+   .sec-valid{
+    background-color: grey;
+    width: 30%;
+    margin: auto;
+    border-radius: 2%;
+    padding-top: 15px;
+    padding-bottom: 20px;
+    margin-top: 10px;
+   }
+    #password{
+    padding: 8px;
+    margin: 5px;
+   }
+   #count{
+    font-weight: bold;
+    /* margin: 30%; */
+  }
+  #set span{
+     justify-content:space-between;
+     margin: 13%;
+   }
+   #rules{
+    margin-top: 10%;
+    text-indent:15%;
+    text-align: start;
+    color: rgb(203, 17, 17);
+    font-weight: bold;
+   }
+   #see{
+    cursor: pointer;
+   }
