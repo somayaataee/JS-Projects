@@ -104,6 +104,7 @@
 // ========================= 5 password validation
 const passwordEl = document.getElementById('password');
 const seeEl = document.getElementById('see');
+const countEl = document.getElementById('count');
 
 is_validation =false;
 
@@ -118,4 +119,17 @@ seeEl.addEventListener('click',function(){
         is_validation = true;
         seeEl.textContent ='🙂';
     }
+})
+passwordEl.addEventListener('input',function(){
+    const passwordValue = passwordEl.value;
+    countEl.textContent = `Length: ${passwordValue.length}`;
+
+    if(passwordValue.length >= 5){
+        const checkEl =document.getElementById('check0');
+        checkEl.style.color = 'green';
+    }else{
+        const checkEl =document.getElementById('check0');
+        checkEl.style.color = 'red';
+    }
+
 })
