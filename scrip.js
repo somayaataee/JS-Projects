@@ -105,6 +105,11 @@
 const passwordEl = document.getElementById('password');
 const seeEl = document.getElementById('see');
 const countEl = document.getElementById('count');
+const check0El =document.getElementById('check0');
+const check1El =document.getElementById('check1');
+const check2El =document.getElementById('check2');
+const check3El =document.getElementById('check3');
+const check4El =document.getElementById('check4');
 
 is_validation =false;
 
@@ -124,12 +129,30 @@ passwordEl.addEventListener('input',function(){
     const passwordValue = passwordEl.value;
     countEl.textContent = `Length: ${passwordValue.length}`;
 
-    if(passwordValue.length >= 5){
-        const checkEl =document.getElementById('check0');
-        checkEl.style.color = 'green';
-    }else{
-        const checkEl =document.getElementById('check0');
-        checkEl.style.color = 'red';
-    }
+    let color0,color1,color2,color3,color4 ='red';
 
+    if(passwordValue.length >= 5){
+        color0 = 'green';
+    }
+    check0El.style.color =color0;
+
+    if(passwordValue.length <= 10 && passwordValue.length >= 5){
+        color1 ='green';
+    }
+    check1El.style.color=color1;
+
+    if(passwordValue.match(/[0-9]/gi)){
+        color2 ='green';
+    }
+    check2El.style.color =color2;
+
+    if(passwordValue.match(/^[a-z0-9\s]/gi)){
+        color3 ='green';
+    }
+    check3El.style.color =color3;
+
+    if(!passwordValue.match(/\s/gi) && passwordValue){
+        color4 ='green';
+    }
+    check4El.style.color =color4;
 })
